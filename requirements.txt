@@ -1,0 +1,8 @@
+gradio
+yfinance
+feedparser
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
